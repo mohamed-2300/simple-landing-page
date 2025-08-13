@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Mountains - MS",
+  title: "RedMoon - Home",
   description: "introduction to an over-rated animation",
 };
 
